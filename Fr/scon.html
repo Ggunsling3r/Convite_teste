@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Convite Surpresa</title>
+    <link rel="stylesheet" type="text/css" href="./css.css" media="screen" />
+</head>
+<body>
+    <canvas id="fx"></canvas>
+
+
+    <!-- GIF ESQUERDA -->
+<img class="side-gif left-gif"
+     src="https://i.giphy.com/xT0xeoWXk2oHyatPZS.webp"
+     alt="gif esquerda">
+
+<!-- GIF DIREITA -->
+<img class="side-gif right-gif"
+     src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzN3b24wMTE5a2VwM2t6YnByb2ZkN3RuNm00Z2ttbGxvbjJ0cXpxZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/KwUmc0GDoqtOw/giphy.gif"
+     alt="gif direita">
+
+    <div class="card" role="region" aria-label="Convite especial para o professor Leandro Frodo">
+        <div style="padding:6px 0 6px 12px">
+            <h1>Professor Leandro da Silva — "Frodo"</h1>
+            <div class="sub">Você foi escolhido por unanimidade para ser <strong style="color: #ffca28;">nosso representante</strong>.</div>
+            <p class="lead">Você é conhecido pelo foco, sabedoria nas cadeiras e pela postura tranquila e engraçada —
+                por isso pensamos: quem melhor para guiar nossa turma nesta cerimônia?</p>
+
+            <!-- attention: este espaço fica vazio até clicar em ACEITAR -->
+            <div class="class-list" id="classList"></div>
+
+            <div class="hint">Dica: clique em <strong>ACEITAR</strong> e prepare-se para uma avalanche de gratidão 🎓✨
+            </div>
+        </div>
+
+        <div class="rightcol">
+            <div class="badge" id="badge">
+                <div class="portrait" id="portrait">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu1vD1G7SROinrzWWbY_k7w0OOYgWAXrXVaQ&s" alt="">
+                </div>
+                <div class="nickname">"Frodo"</div>
+                <div class="role">Professor & Mentor</div>
+                <div style="font-size:12px;opacity:0.95">Inteligência afiada • Disciplina • Paciência</div>
+            </div>
+
+            <div style="text-align:center;margin-top:8px">
+                <div class="question">Aceita ser nosso <span class="big">REPRESENTANTE?</span></div>
+                <div class="btns" style="margin-top:12px">
+                    <button class="yes" id="btnYes">ACEITAR</button>
+                    <button class="no" id="btnNo">PRECISO PENSAR</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- SURPRISE: agora é bloco normal (não absoluto) e aparece abaixo -->
+        <div class="surprise" id="surprise" aria-hidden="true">
+            <h2 style="font-size:34px;margin:0;color:var(--accent)">Sim! 🎉</h2>
+            <p style="margin:8px 0 0 0;font-weight:700">A turma Projeto Pescar 2025 agradece e convida-o oficialmente para a
+                nossa formatura.</p>
+            <p style="margin:10px 0 0 0;opacity:0.95">Assinaturas abaixo:</p>
+
+            <div id="signatures"
+                style="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;max-width:720px;margin-left:auto;margin-right:auto">
+            </div>
+
+            <!-- LOGOS DAS TECNOLOGIAS -->
+            <div id="techLogos" class="logos-area">
+                <img src="icons/android.webp" alt="Android">
+                <img src="icons/flutter.png" alt="Flutter">
+                <img src="icons/gpt.png" alt="GPT">
+                <img src="icons/qi.jpeg" alt="QI">
+                <img src="icons/TodeFeriasAPP.png" alt="Tô de Férias App">
+            </div>
+
+
+        </div>
+
+        <div class="smoke" aria-hidden="true">
+            <div class="p" style="animation:rise 4.5s ease-in-out infinite;left:10%"></div>
+            <div class="p" style="animation:rise 5.6s ease-in-out infinite;left:45%;width:20px;height:20px"></div>
+            <div class="p" style="animation:rise 6.3s ease-in-out infinite;left:75%;width:14px;height:14px"></div>
+        </div>
+    </div>
+
+    <script src="./js.js"></script>
+</body>
+
+
+<audio id="bgm" src="song/music.mp3" autoplay loop></audio>
+
+</html>
